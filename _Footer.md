@@ -1,1 +1,1 @@
-All materials in this repository Copyright © 2022 by Leon Starr. All rights reserved.
+All materials in this wiki and repository Copyright © 2022 by Leon Starr. All rights reserved.
