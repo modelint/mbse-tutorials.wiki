@@ -18,3 +18,8 @@ Let's add in some ellipse semantics.
 
 Now that we have an adequate vocabulary, we are in a position to solve the problem. In fact, once we discover the semantics we need, the problem practically solves itself.
 
+### Modeling a vocabulary
+
+We model the vocabulary or, if you want to sound smart, "semantics" of our problem space with a class model. We use a class model rather than an ontology since we are interested in more than just compiling a network of related terms.
+
+We're ultimately going to use our semantics to support executable behavior. So we'll also need to capture the rules and constraints that apply to our terminology.
