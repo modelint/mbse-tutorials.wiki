@@ -25,3 +25,6 @@ We model the vocabulary or, if you want to sound smart, "semantics" of our probl
 We're ultimately going to use our semantics to define executable behavior and computations. So we'll also need to capture the rules and constraints that apply to our terminology. A class model does this by allowing us to define precise relationships and constraints defined on multiplicity and attribute value ranges.
 
 So that's what we're up to here—building a powerful semantic model that defines our subject matter and then using that as a foundation for defining executable behavior.
+
+### An example class model
+
