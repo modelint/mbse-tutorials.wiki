@@ -3,3 +3,5 @@ You cannot solve a problem, let alone specify a system, without an adequate and 
 Consider the problem of computing the area and eccentricity of an ellipse. You may already know how to do this and, if not, you can surely google up the answer.
 
 But humor me for a moment and pretend that you don't remember exactly how and you're at a cafe with a shitty internet connection.
+
+You draw this picture and ponder for a moment...
