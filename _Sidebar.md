@@ -1,7 +1,9 @@
 ### [[Content Overview]]
+
 ---
+
 ### How to Build Class Models
 
-#### [[Lesson 1]]
+### [[Lesson 1]]
 
 
