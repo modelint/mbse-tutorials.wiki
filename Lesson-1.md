@@ -22,4 +22,6 @@ Now that we have an adequate vocabulary, we are in a position to solve the probl
 
 We model the vocabulary or, if you want to sound smart, "semantics" of our problem space with a class model. We use a class model rather than an ontology since we are interested in more than just compiling a network of related terms.
 
-We're ultimately going to use our semantics to support executable behavior. So we'll also need to capture the rules and constraints that apply to our terminology.
+We're ultimately going to use our semantics to define executable behavior and computations. So we'll also need to capture the rules and constraints that apply to our terminology. A class model does this by allowing us to define precise relationships and constraints defined on multiplicity and attribute value ranges.
+
+So that's what we're up to here. Building a powerful semantic model that defines our subject matter and then using that as a foundation for defining executable behavior.
