@@ -1,3 +1,5 @@
+### Use your words
+
 You cannot solve a problem, let alone specify a system, without an adequate and sufficiently precise vocabulary.
 
 Consider the problem of computing the area and eccentricity of an ellipse. You may already know how to do this and, if not, you can surely google up the answer.
@@ -15,3 +17,4 @@ Let's add in some ellipse semantics.
 [[images/lesson-01/20.png]]
 
 Now that we have an adequate vocabulary, we are in a position to solve the problem. In fact, once we discover the semantics we need, the problem practically solves itself.
+
