@@ -7,3 +7,9 @@ But humor me for a moment and pretend that you don't remember exactly how and yo
 You draw this picture and ponder for a moment...
 
 [[images/lesson-01/10.png]]
+
+Well, we know there must be a center, but that's not much to compute with.
+
+Let's add in some ellipse semantics.
+
+[[images/lesson-01/20.png]]
