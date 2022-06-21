@@ -5,3 +5,5 @@ Consider the problem of computing the area and eccentricity of an ellipse. You m
 But humor me for a moment and pretend that you don't remember exactly how and you're at a cafe with a shitty internet connection.
 
 You draw this picture and ponder for a moment...
+
+[[images/lesson-01/10.png]]
