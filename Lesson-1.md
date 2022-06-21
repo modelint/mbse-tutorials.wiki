@@ -13,3 +13,5 @@ Well, we know there must be a center, but that's not much to compute with.
 Let's add in some ellipse semantics.
 
 [[images/lesson-01/20.png]]
+
+Now that we have an adequate vocabulary, we are in a position to solve the problem. In fact, once we discover the semantics we need, the problem practically solves itself.
