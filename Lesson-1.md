@@ -56,9 +56,13 @@ How about Runways? It turns out that the number printed on the runway 27 for exa
 
 We call a characteristic, or combination of characteristics that distinguish instances an identifier. Tail number is the identifier of Taxiing Aircraft and Runway name is the identifier of Runway in our example.
 
-Let's take a look at some example instances of our two classes:
+Let's grab the specification of some airport, SFO is near me, and populate some example instances of our Runway class:
 
-[[images/lesson-1/30.png]]
+[[images/lesson-01/30.png]]
+
+And let's just use the US tail number specification to generate a population of Taxing Aircraft instances:
+
+[[images/lesson-01/40.png]]
 
 ### Relationships
 
