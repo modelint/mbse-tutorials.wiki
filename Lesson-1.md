@@ -28,3 +28,9 @@ So that's what we're up to here—building a powerful semantic model that define
 
 ### An example class model
 
+Let's say that we are building an air traffic control system that, as one of its requirements, assigns aircraft to available runways for takeoff. We are going to keep this example super simple, so that's all we care about in this example. Assigning aircraft to a runway for takeoff.
+
+
+
+
+
