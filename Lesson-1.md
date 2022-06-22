@@ -58,7 +58,7 @@ We call a characteristic, or combination of characteristics that distinguish ins
 
 Let's take a look at some example instances of our two classes:
 
-[[images/lesson-1/30.png]]
+[[images/lesson-01/30.png]]
 
 ### Relationships
 
