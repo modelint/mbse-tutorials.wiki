@@ -28,7 +28,23 @@ So that's what we're up to here—building a powerful semantic model that define
 
 ### An example class model
 
-Let's say that we are building an air traffic control system that, as one of its requirements, assigns aircraft to available runways for takeoff. We are going to keep this example super simple, so that's all we care about in this example. Assigning aircraft to a runway for takeoff.
+Let's say that we are building an air traffic control system that, as one of its requirements, assigns aircraft to available runways for takeoff.
+
+And actually, that's an important point. We don't just start modeling vocabulary without purpose. Specifically, we need three things to get us focused:
+
+1. Requirements
+2. Project scope
+3. Level of abstraction (subject matter definition)
+
+The first two things are pretty straightforward. Requirements-wise our system must assign any aircraft that wishes to takeoff to an available runway. And if multiple aircraft have been assigned to takeoff from the same runway, as is often the case, they need to take off in a prescribed order. Given some aircraft, we should be able to find out its takeoff order.
+
+We'll assume that some air traffic controller assigns the runway, so the actual choosing of a runway is outside our scope.
+
+
+
+ We are going to keep this example super simple, so that's all we care about in this example. Assigning aircraft to a runway for takeoff.\
+
+
 
 
 
