@@ -50,6 +50,7 @@ Now let's consider the terminology we need to solve the problem. Which things ar
 
 We need a way to tell one aircraft apart from another. Is there any characteristic of an Aircraft that guarantees that no two instances are confused with one another? Yes, the tail number. This is a real world identification policy designed to distinguish one aircraft from another.
 
+How about Runways? It turns out that the number printed on the runway 27 for example both establishes its heading (270 degrees) and is unique. If you have two parallel runways, you distinguish them by adding a letter to the name. So 27R and 27L refer to parallel runways oriented at 270 degrees on the left and right sides.
 
 
 
