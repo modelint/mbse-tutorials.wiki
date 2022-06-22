@@ -38,11 +38,15 @@ And actually, that's an important point. We don't just start modeling vocabulary
 
 The first two things are pretty straightforward. Requirements-wise our system must assign any aircraft that wishes to takeoff to an available runway. And if multiple aircraft have been assigned to takeoff from the same runway, as is often the case, they need to take off in a prescribed order. Given some aircraft, we should be able to find out its takeoff order.
 
-We'll assume that some air traffic controller assigns the runway, so the actual choosing of a runway is outside our scope.
+We'll assume that some air traffic controller assigns the runway, so the actual choosing of a runway is outside our scope. And we won't worry about landing any planes. So that's our scope more or less.
+
+Level of abstraction is actually the most important thing when it comes to modeling even though it may not be the most obvious. What do we mean by that? We need some way to decide what kinds of details we are modeling. For example, we need some way to pose the query: "What position is aircraft N1382RQ in for takeoff?" Is there a command line interface? Voice? Are we clicking on an aircraft icon? Let's focus on the aircraft domain and ignore the user interface. That's an example of choosing specific subject matter to model. We're going to ignore all user interface details. Of course, those will need to be handled in our system, but the rules of aircraft management stand on their own and can be paired with any manner of user interface. In fact, it can be argued, that it is best to understand the aircraft management rules first and then chose or design an appropriate user interface rather than the other way around.
+
+We'll be covering these three ideas, requirements, scope, and subject matter definition in a lot of detail in coming lessons. This is just a heads up that you need to have these all squared away before you can model effectively. You will have no way of knowing if your model is covers the desired scope, requirements and delivers the right level of detail otherwise.
 
 
 
- We are going to keep this example super simple, so that's all we care about in this example. Assigning aircraft to a runway for takeoff.\
+ We are going to keep this example super simple, so that's all we care about in this example. Assigning aircraft to a runway for takeoff.
 
 
 
