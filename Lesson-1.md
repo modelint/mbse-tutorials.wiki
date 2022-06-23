@@ -80,10 +80,11 @@ Now let's say that we see that Taxiing Aircraft `N99126B` is assigned to take of
 
 But what is this relationship exactly and what are its rules?
 
-From the perspective of any arbitrary instance of Taxiing Aircraft, it can be assigned to at most one runway for takeoff at any given time.
+From the perspective of any arbitrary instance of Taxiing Aircraft, it can be assigned to at most one runway for takeoff at any given time. Does that sound right?
 
 From the perspective of any arbitrary instance of Runway, it can have zero, one or many Taxiing Aircraft assigned at any time. Do you agree?
 
+Note that our relationship has two perspectives, each taken from the point of view of an arbitrary instance on one side or the other.
 
 
 
