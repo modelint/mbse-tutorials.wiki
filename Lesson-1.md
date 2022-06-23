@@ -86,6 +86,8 @@ From the perspective of any arbitrary instance of Runway, it can have zero, one 
 
 Note that our relationship has two perspectives, each taken from the point of view of an arbitrary instance on one side or the other.
 
+[[images/lesson-01/60.png]]
+
 
 
 
