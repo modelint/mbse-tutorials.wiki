@@ -126,7 +126,12 @@ We're going to need another table. Let's try this:
 
 [[images/lesson-01/90.png]]
 
-Each table we use represents a class population.
+Wow! Isn't that satisfyingly minimal compared to our previous attempt? There was only one mapping to record and we did it with a single row. No need for any weird empty cells.
+
+Each table we use represents a class population. This means that there must be a class missing from our model. Let's update it to include our new table.
+
+[[images/lesson-01/100.png]]
+
 
 
 
