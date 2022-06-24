@@ -108,6 +108,11 @@ In the previous figures of this lesson we drew set diagrams. That's a useful way
 
 [[images/lesson-01/70.png]]
 
+Like any visual representation, the table is a bit misleading in that it appears to suggest a vertical ordering. But we think of a class as a set definition. Two important things about sets: Elements are not ordered and there is no duplication. Keep this in mind when you look at any of our class tables.
+
+It does bring up the question of how do we represent the order of planes line up for a given Runway. Hang on, we'll get to that soon.
+
+First we need to ask our selves how to represent that blue line shown earlier between `N99126B` and `28R`.
 
 
 
