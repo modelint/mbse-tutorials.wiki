@@ -114,6 +114,11 @@ It does bring up the question of how do we represent the order of planes line up
 
 First we need to ask our selves how to represent that blue line shown earlier between `N99126B` and `28R`.
 
+Here's one way to do it:
+
+[[images/lesson-01/80.png]]
+
+
 
 
 
