@@ -106,6 +106,9 @@ When we refer to data or instances, we are thinking about a particular scenario,
 
 In the previous figures of this lesson we drew set diagrams. That's a useful way to show that we are dealing with sets, but we need something a little easier to manage, especially when we are considering larger populations across multiple classes and relationships.
 
+[[images/lesson-01/70.png]]
+
+
 
 
 
