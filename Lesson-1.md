@@ -88,6 +88,16 @@ Note that our relationship has two perspectives, each taken from the point of vi
 
 [[images/lesson-01/60.png]]
 
+The above notation is read by starting with an instance on one side and reading the perspective on the other side.
+
+For example: A Taxiing Aircraft is queued for takeoff from zero or one Runway
+
+We can refer to the entire Relationship by its name. Here we have the `R1` relationship.
+
+#### Rules
+
+We have captured a few rules in the process of defining this relationship. For example, we will not allow the same Taxiing Aircraft to be assigned two Runways to take off from at the same time. We do allow for the possibility that a Taxiing Aircraft is not always assigned to a Runway for takeoff, and so on. Student exercise: How many rules have we captured here?
+
 
 
 
