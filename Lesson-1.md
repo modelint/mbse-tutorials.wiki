@@ -124,6 +124,9 @@ Okay, how about doing it the other way around. We could add an attribute (column
 
 We're going to need another table. Let's try this:
 
+[[images/lesson-01/90.png]]
+
+
 
 
 
