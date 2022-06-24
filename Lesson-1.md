@@ -132,6 +132,10 @@ Each table we use represents a class population. This means that there must be a
 
 [[images/lesson-01/100.png]]
 
+We've updated our model to include an extra class. Notice how we named the new class by converting a verb-y perspective into a noun-y class name. This makes sense because an instance in the Takeoff Assignment class is the result of performing the action implied by the perspective.
+
+To assign a Taxiing Aircraft to a Runway we create an instance of Takeoff Assignment. If we wanted to revoke an assignment we would simply delete an instance of Takeoff Assignment.
+
 
 
 
