@@ -126,6 +126,8 @@ We're going to need another table. Let's try this:
 
 [[images/lesson-01/90.png]]
 
+Each table we use represents a class population.
+
 
 
 
