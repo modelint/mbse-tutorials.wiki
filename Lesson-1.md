@@ -148,6 +148,22 @@ And let's fill in our tables with the new scenario:
 
 [[images/lesson-01/130.png]]
 
+Our tables show all of the assignments. Remember that set elements (our rows) are not ordered. So how to we capture the takeoff sequence for each runway?
+
+There are two different ways that we can capture order in our class model. I'm going to show you the way I would model this particular situation given our tiny set of requirements. But the other method is quite useful as well and we'll, depending on our needs, and we'll get to that in a future example.
+
+The technique we'll use here is to add an ordering attribute to our Takeoff Assignment table as shown:
+
+[[images/lesson-01/140.png]]
+
+Now let's update the class diagram to include that ordering attribute and the implied ordinal relationship.
+
+[[images/lesson-01/140.png]]
+
+
+
+
+
 
 
 
