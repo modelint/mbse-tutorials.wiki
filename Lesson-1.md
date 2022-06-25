@@ -158,7 +158,7 @@ The technique we'll use here is to add an ordering attribute to our Takeoff Assi
 
 Now let's update the class diagram to include that ordering attribute and the implied ordinal relationship.
 
-[[images/lesson-01/140.png]]
+[[images/lesson-01/150.png]]
 
 
 
