@@ -140,6 +140,8 @@ You may be wondering why the attributes aren't shown on the class diagram. Actua
 
 [[images/lesson-01/110.png]]
 
+The model seems to match the data in our simple scenario of a single aircraft being assigned for takeoff. Let's make the scenario more interesting and see how well the model holds up.
+
 
 
 
