@@ -144,6 +144,11 @@ The model seems to match the data in our simple scenario of a single aircraft be
 
 [[images/lesson-01/120.png]]
 
+And let's fill in our tables with the new scenario:
+
+[[images/lesson-01/130.png]]
+
+
 
 
 
